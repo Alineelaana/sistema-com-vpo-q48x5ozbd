@@ -32,8 +32,8 @@ export const LoginPage: React.FC = () => {
   const [loading, setLoading] = useState(false)
 
   // Login form
-  const [loginIdentifier, setLoginIdentifier] = useState('alineelaana@gmail.com')
-  const [loginPassword, setLoginPassword] = useState('Skip@Pass')
+  const [loginIdentifier, setLoginIdentifier] = useState('')
+  const [loginPassword, setLoginPassword] = useState('')
 
   // Signup form
   const [signupName, setSignupName] = useState('')
@@ -193,7 +193,7 @@ export const LoginPage: React.FC = () => {
                       type="text"
                       value={loginIdentifier}
                       onChange={(e) => setLoginIdentifier(e.target.value)}
-                      placeholder="Ex: alineelaana ou email@transconnect.com.br"
+                      placeholder="Ex: seu.usuario ou email@transconnect.com.br"
                       required
                       className="pl-9 bg-slate-900 border-slate-800 text-white placeholder:text-slate-500 focus-visible:ring-indigo-500"
                     />
@@ -224,19 +224,6 @@ export const LoginPage: React.FC = () => {
                       required
                       className="pl-9 bg-slate-900 border-slate-800 text-white placeholder:text-slate-500 focus-visible:ring-indigo-500"
                     />
-                  </div>
-                </div>
-
-                <div className="p-3 bg-slate-900/90 rounded border border-slate-800 text-xs text-slate-400 space-y-1">
-                  <span className="font-semibold text-slate-300 block">
-                    Credenciais de Teste / Padrão:
-                  </span>
-                  <div>
-                    Login / E-mail: <strong className="text-indigo-300">alineelaana</strong> ou{' '}
-                    <strong className="text-indigo-300">alineelaana@gmail.com</strong>
-                  </div>
-                  <div>
-                    Senha: <strong className="text-indigo-300">Skip@Pass</strong>
                   </div>
                 </div>
 
